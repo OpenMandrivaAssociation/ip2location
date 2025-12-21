@@ -13,6 +13,11 @@ Source0:	http://www.ip2location.com/download/C-IP2Location-%{version}.tar.gz
 Patch0:		C-IP2Location-4.0.2-soname.diff
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 IP2Location is a C library that enables the user to find the country, region,
 city, coordinates, zip code, time zone, ISP, domain name, connection type,
