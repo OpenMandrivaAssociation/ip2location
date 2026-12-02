@@ -5,7 +5,7 @@
 Summary:	IP2Location C Library
 Name:		ip2location
 Version:	4.0.2
-Release:	2
+Release:	3
 Group:		System/Libraries
 License:	GPLv2
 URL:		https://www.ip2location.com/
